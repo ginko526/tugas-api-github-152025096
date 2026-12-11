@@ -13,3 +13,6 @@ Proyek ini adalah implementasi REST API sederhana menggunakan Python (Flask) unt
 | `POST` | `/mahasiswa` | Menambahkan data mahasiswa baru dari JSON body | `201`, `400` |
 | `PUT` | `/mahasiswa/<id>` | Memperbarui data mahasiswa berdasarkan ID | `200`, `404` |
 | `DELETE` | `/mahasiswa/<id>` | Menghapus data mahasiswa berdasarkan ID | `200`, `404` |
+
+![API browser](image.png)
+![Client](image-1.png)
